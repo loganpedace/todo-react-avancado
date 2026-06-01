@@ -1,0 +1,42 @@
+@use 'variables' as *;
+
+ul {
+    list-style: none;
+
+    li {
+        display: flex;
+        align-items: center;
+        gap: $espacamento-pq;
+        padding: $espacamento-pq 0;
+        border-bottom: 1px solid $cor-das-linhas;
+
+        input[type='checkbox']{
+            width: 18px;
+            height: 18px;
+            accent-color: $cor-destaque;
+            cursor: pointer;
+        }
+
+        span {
+            flex: 1;
+            font-size: 1.3rem;
+
+            &.completed {
+                text-decoration: line-through;
+                color: $cor-concluida;
+            }
+        }
+
+        button {
+            background: transparent;
+            border: none;
+            color: $cor-concluida;
+            font-size: 1.1rem;
+            cursor: pointer;
+
+            &:hover {
+                color: $cor-destaque;
+            }
+        }
+    }
+}

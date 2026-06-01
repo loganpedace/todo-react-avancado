@@ -1,0 +1,33 @@
+@use 'variables' as *;
+
+// Importa os estilos dos componentes
+@use 'form';
+@use 'filters';
+@use 'list';
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: $cor-do-site;
+    font-family: $fonte-principal;
+    color: $cor-do-texto;
+    min-height: 100vh;
+}
+
+.todo-app {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: $espacamento-gd;
+
+    h1 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: $espacamento-md;
+        border-bottom: 2px solid $cor-destaque;
+        padding-bottom: $espacamento-pq;
+    }
+}

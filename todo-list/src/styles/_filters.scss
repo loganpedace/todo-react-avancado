@@ -1,0 +1,28 @@
+@use 'variables' as *;
+
+.filters {
+    display: flex;
+    gap: $espacamento-pq;
+    margin-bottom: $espacamento-md;
+
+    button {
+        background: transparent;
+        border: 2px solid $cor-das-linhas;
+        border-radius: 20px;
+        padding: $espacamento-pq $espacamento-md;
+        font-family: $fonte-principal;
+        font-size: 1.1rem;
+        color: $cor-do-texto;
+        cursor: pointer;
+
+        &:hover {
+            border-color: $cor-destaque;
+        }
+
+        &.active {
+            background: $cor-destaque;
+            border-color: $cor-destaque;
+            color: white;
+        }
+    }
+}

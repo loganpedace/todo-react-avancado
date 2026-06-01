@@ -1,0 +1,38 @@
+@use 'variables' as *;
+
+form {
+    display: flex;
+    gap: $espacamento-pq;
+    margin-bottom: $espacamento-md;
+
+    input[type='text'] {
+        flex: 1;
+        background: transparent;
+        border: none;
+        border-bottom: 2px solid $cor-do-texto;
+        font-family: $fonte-principal;
+        font-size: 1.3rem;
+        color: $cor-do-texto;
+        padding: $espacamento-pq;
+        outline: none;
+
+        &::placeholder {
+            color: $cor-concluida;
+        }
+    }
+
+    button {
+        background: $cor-destaque;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        padding: $espacamento-pq $espacamento-md;
+        font-family: $fonte-principal;
+        font-size: 1.2rem;
+        cursor: pointer;
+
+        &:hover {
+            opacity: 0.85;
+        }
+    }
+}
